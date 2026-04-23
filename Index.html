@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Game Store</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Cairo',sans-serif}
+
+body{
+background: radial-gradient(circle,#0b0f1a,#05070d);
+color:#fff;
+}
+
+/* HEADER */
+.header{
+display:flex;
+justify-content:space-between;
+padding:15px;
+}
+
+.logo{
+font-size:22px;
+color:#00eaff;
+font-weight:bold;
+}
+
+.btn{
+background:linear-gradient(90deg,#00eaff,#7b5cff);
+padding:10px 15px;
+border-radius:20px;
+text-decoration:none;
+color:#fff;
+}
+
+/* HERO */
+.hero{
+text-align:center;
+padding:20px;
+}
+
+.hero span{
+color:#00eaff;
+text-shadow:0 0 15px #00eaff;
+}
+
+/* GRID */
+.games{
+display:grid;
+grid-template-columns:repeat(2,1fr);
+gap:15px;
+padding:15px;
+}
+
+/* CARD */
+.game{
+background:rgba(255,255,255,0.05);
+border-radius:20px;
+padding:10px;
+transition:.3s;
+border:1px solid rgba(0,255,255,0.2);
+}
+
+.game:hover{
+transform:scale(1.05);
+box-shadow:0 0 20px #00eaff;
+}
+
+.game img{
+width:100%;
+border-radius:10px;
+}
+
+.price{
+color:#00ffcc;
+margin:5px 0;
+}
+
+/* BUTTON */
+.buy{
+display:inline-block;
+padding:8px 12px;
+border-radius:10px;
+background:#00eaff;
+color:#000;
+text-decoration:none;
+}
+
+/* PAYMENT */
+.payment{
+margin:20px;
+padding:15px;
+background:rgba(255,255,255,0.05);
+border-radius:15px;
+text-align:center;
+}
+
+/* WHATSAPP */
+.whatsapp{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#25D366;
+padding:15px;
+border-radius:50%;
+text-decoration:none;
+font-size:20px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="header">
+<div class="logo">🎮 Game Store</div>
+<a href="#games" class="btn">ابدأ الشراء</a>
+</div>
+
+<div class="hero">
+<h1>أفضل <span>حسابات وشحن الألعاب ⚡</span></h1>
+<p>🔥 بيع حسابات - شحن فوري - جوائز</p>
+</div>
+
+<div class="games" id="games">
+
+<div class="game">
+<img src="https://wallpapercave.com/wp/wp5128415.jpg">
+<h3>Free Fire</h3>
+<div class="price">50 جنيه</div>
+<a class="buy" href="https://wa.me/201033596205?text=عايز حساب Free Fire">شراء</a>
+</div>
+
+<div class="game">
+<img src="https://wallpapercave.com/wp/wp7420952.jpg">
+<h3>PUBG Mobile</h3>
+<div class="price">70 جنيه</div>
+<a class="buy" href="https://wa.me/201033596205?text=عايز حساب PUBG">شراء</a>
+</div>
+
+<div class="game">
+<img src="https://wallpapercave.com/wp/wp6108845.jpg">
+<h3>Fortnite</h3>
+<div class="price">100 جنيه</div>
+<a class="buy" href="https://wa.me/201033596205?text=عايز حساب Fortnite">شراء</a>
+</div>
+
+<div class="game">
+<img src="https://wallpapercave.com/wp/wp6954572.jpg">
+<h3>Call of Duty</h3>
+<div class="price">80 جنيه</div>
+<a class="buy" href="https://wa.me/201033596205?text=عايز حساب COD">شراء</a>
+</div>
+
+</div>
+
+<div class="payment">
+💳 طرق الدفع:<br>
+📱 فودافون كاش: 01033596205<br>
+🏦 InstaPay: اكتب اسمك هنا
+</div>
+
+<a class="whatsapp" href="https://wa.me/201033596205">💬</a>
+
+</body>
+</html>
